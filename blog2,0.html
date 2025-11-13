@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Theme Modified Based on www.w3schools.com - No Copyright -->
+  <title>Higiene Personal y Cuidado Bucal</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <link href="https://fonts.googleapis.com/css?family=Montserrat|Poppins" rel="stylesheet">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #4CAF50, #8BC34A, #2E7D32);
+      color: #333333;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container-fluid {
+      padding-top: 70px;
+      padding-bottom: 70px;
+    }
+
+    h1.main-title {
+      text-transform: uppercase;
+      font-weight: 700;
+      font-size: 48px;
+      margin-bottom: 20px;
+      color: #ffffff;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+      text-align: center;
+    }
+
+    h3.margin {
+      text-transform: uppercase;
+      font-weight: 700;
+      font-size: 32px;
+      margin-bottom: 40px;
+      color: #ffffff;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    .navbar {
+      background-color: #ffffff;
+      border: none;
+      border-radius: 0;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+    }
+    .navbar-nav li a {
+      color: #2E7D32 !important;
+      font-weight: 600;
+    }
+    .navbar-nav li a:hover {
+      color: #4CAF50 !important;
+    }
+
+    .bg-1, .bg-2, .bg-3, .bg-4, .bg-5, .bg-6, .bg-7 {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 25px;
+      margin: 20px auto;
+      width: 90%;
+      box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+      backdrop-filter: blur(8px);
+      padding: 40px 30px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .bg-1:hover, .bg-2:hover, .bg-3:hover, .bg-4:hover, .bg-5:hover, .bg-6:hover, .bg-7:hover {
+      transform: scale(1.02);
+      box-shadow: 0 8px 35px rgba(0,0,0,0.3);
+    }
+
+    .bg-2 blockquote {
+      font-size: 20px;
+      color: #2E7D32;
+      font-style: italic;
+      border-left: 5px solid #4CAF50;
+      padding-left: 15px;
+    }
+
+    .img-circle {
+      border: 4px solid #ffffff;
+      box-shadow: 0 0 20px rgba(76, 175, 80, 0.6);
+      transition: transform 0.3s ease;
+    }
+    .img-circle:hover {
+      transform: scale(1.05);
+    }
+    .img-responsive {
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(76, 175, 80, 0.4);
+      transition: transform 0.3s ease;
+    }
+    .img-responsive:hover {
+      transform: scale(1.05);
+    }
+
+    .date-author {
+      text-align: center;
+      color: #ffffff;
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    .intro-section {
+      text-align: center;
+      padding: 20px;
+    }
+
+    .index-section ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    .index-section li {
+      margin: 10px 0;
+    }
+
+    .index-section a {
+      color: #2E7D32;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .index-section a:hover {
+      color: #4CAF50;
+    }
+
+    .cta-section {
+      background-color: #FF9800;
+      color: white;
+      text-align: center;
+      padding: 30px;
+      border-radius: 25px;
+      margin: 20px auto;
+      width: 90%;
+    }
+
+    .links-section ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    .links-section li {
+      margin: 10px 0;
+    }
+
+    .links-section a {
+      color: #4169E1;
+      text-decoration: none;
+    }
+
+    .links-section a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background-color: #2E7D32;
+      padding: 30px 0;
+      color: #fff;
+      text-align: center;
+    }
+    footer h2, footer h4, footer p {
+      margin: 5px 0;
+    }
+
+    @media (max-width: 768px) {
+      .bg-1, .bg-2, .bg-3, .bg-4, .bg-5, .bg-6, .bg-7, .cta-section {
+        width: 95%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-default">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>                        
+      </button>
+      <a class="navbar-brand" href="#">Higiene Personal y Cuidado Bucal</a>
+    </div>
+    <div class="collapse navbar-collapse" id="myNavbar">
+      <ul class="nav navbar-nav navbar-right">
+        <li><a href="#introduccion">Introducción</a></li> 
+        <li><a href="#indice">Índice</a></li> 
+        <li><a href="#importancia">Importancia de la Higiene Personal</a></li> 
+        <li><a href="#practicas">Prácticas Básicas de Higiene</a></li> 
+        <li><a href="#piel">Cuidado de la Piel</a></li>  
+        <li><a href="#cabello">Cuidado del Cabello</a></li>  
+        <li><a href="#bucal">Cuidado Bucal</a></li> 
+        <li><a href="#conclusion">Conclusión</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Título Principal y Metadatos -->
+<div class="container-fluid text-center" style="background: rgba(0,0,0,0.1); padding: 20px;">
+  <h1 class="main-title">Higiene Personal y Cuidado Bucal</h1>
+  <div class="date-author">
+    <p><strong>Fecha:</strong> 12 de noviembre de 2025</p>
+    <p><strong>Autor:</strong> Grok, creado por xAI</p>
+  </div>
+</div>
+
+<!-- Introducción -->
+<section id="introduccion" class="container-fluid bg-1 text-center intro-section">
+  <h3 class="margin">Introducción</h3>
+  <img src="https://via.placeholder.com/350x350/4CAF50/ffffff?text=Higiene+Personal" class="img-responsive img-circle margin" alt="Imagen de higiene personal" width="350" height="350">
+  <p class="lead" style="color: #2E7D32; font-size: 18px; margin-top: 20px;">La higiene personal es esencial para nuestra salud y bienestar diario. Incluye prácticas simples que previenen enfermedades y mejoran nuestra calidad de vida. En esta guía, exploraremos la importancia de la higiene, prácticas básicas, cuidado de la piel, cabello y, especialmente, el cuidado bucal. Con consejos prácticos y visuales, te equiparemos para adoptar hábitos saludables que impacten positivamente en tu rutina.</p>
+</section>
+
+<!-- Índice -->
+<section id="indice" class="container-fluid bg-2 text-center index-section">
+  <h3 class="margin">Índice</h3>
+  <ul>
+    <li><a href="#importancia">1. Importancia de la Higiene Personal</a></li>
+    <li><a href="#practicas">2. Prácticas Básicas de Higiene</a></li>
+    <li><a href="#piel">3. Cuidado de la Piel</a></li>
+    <li><a href="#cabello">4. Cuidado del Cabello</a></li>
+    <li><a href="#bucal">5. Cuidado Bucal</a></li>
+    <li><a href="#conclusion">6. Conclusión</a></li>
+  </ul>
+</section>
+
+<!-- Importancia de la Higiene Personal -->
+<section id="importancia" class="container-fluid bg-3 text-center">
+  <h3 class="margin">Importancia de la Higiene Personal</h3>
+  <img src="https://via.placeholder.com/400x250/8BC34A/ffffff?text=Beneficios+de+la+Higiene" class="img-responsive margin" alt="Gráfico de beneficios" width="400" height="250">
+  <p>La higiene personal previene infecciones, reduce el estrés y mejora la autoestima. Según la OMS, hábitos simples como lavarse las manos evitan millones de enfermedades al año.</p>
+  <div style="text-align: left; margin-top: 20px;">
+    <h4>Beneficios Clave:</h4>
+    <ul>
+      <li>Prevención de enfermedades infecciosas</li>
+      <li>Mejora en la salud mental y social</li>
+      <li>Aumento de la longevidad</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Prácticas Básicas de Higiene -->
+<section id="practicas" class="container-fluid bg-4 text-center">
+  <h3 class="margin">Prácticas Básicas de Higiene</h3>
+  <img src="https://via.placeholder.com/400x250/2E7D32/ffffff?text=Lavado+de+Manos" class="img-responsive margin" alt="Infografía de prácticas" width="400" height="250">
+  <p>Incluye el lavado diario de manos, baño regular y uso de ropa limpia. Dedica al menos 20 segundos al lavado de manos con jabón.</p>
+  <blockquote>
+    "La higiene también es salud: prácticas simples como lavarse las manos pueden salvar vidas." – OMS
+  </blockquote>
+</section>
+
+<!-- Cuidado de la Piel -->
+<section id="piel" class="container-fluid bg-5 text-center">
+  <h3 class="margin">Cuidado de la Piel</h3>
+  <img src="https://via.placeholder.com/350x350/4CAF50/ffffff?text=Cuidado+de+Piel" class="img-responsive img-circle margin" alt="Rutina de cuidado de piel" width="350" height="350">
+  <p>Limpia tu piel dos veces al día, hidrátala y protege del sol con FPS 30+. Evita productos agresivos para prevenir irritaciones.</p>
+  <h4>Pasos Diarios:</h4>
+  <ol>
+    <li>Limpieza</li>
+    <li>Tonificación</li>
+    <li>Hidratación</li>
+  </ol>
+</section>
+
+<!-- Cuidado del Cabello -->
+<section id="cabello" class="container-fluid bg-6 text-center">
+  <h3 class="margin">Cuidado del Cabello</h3>
+  <img src="https://via.placeholder.com/400x250/8BC34A/ffffff?text=Cuidado+de+Cabello" class="img-responsive margin" alt="Consejos para cabello" width="400" height="250">
+  <p>Lava tu cabello según tu tipo (graso/seco) y usa acondicionador. Evita el calor excesivo para mantenerlo saludable.</p>
+</section>
+
+<!-- Cuidado Bucal -->
+<section id="bucal" class="container-fluid bg-7 text-center">
+  <h3 class="margin">Cuidado Bucal</h3>
+  <img src="https://via.placeholder.com/350x350/2E7D32/ffffff?text=Cepillado+Dental" class="img-responsive img-circle margin" alt="Higiene bucal" width="350" height="350">
+  <p>Cepíllate los dientes tres veces al día, usa hilo dental y enjuague. Visita al dentista cada 6 meses para prevenir caries y enfermedades periodontales.</p>
+  <h4>Consejos:</h4>
+  <ul>
+    <li>Cepillo suave y pasta con flúor</li>
+    <li>Evita azúcares excesivos</li>
+    <li>Bebe agua para limpiar la boca</li>
+  </ul>
+</section>
+
+<!-- Llamada a la Acción -->
+<section class="cta-section">
+  <h3 style="color: white; margin-bottom: 15px;">¡Actúa Hoy por Tu Salud!</h3>
+  <p>Implementa estos hábitos en tu rutina diaria. Comparte esta guía con amigos y familia para promover un estilo de vida más saludable. ¡Tu bienestar empieza con un simple lavado de manos!</p>
+  <a href="#introduccion" class="btn btn-light" style="margin-top: 10px;">Volver al Inicio</a>
+</section>
+
+<!-- Enlaces Relevantes -->
+<section id="enlaces" class="container-fluid bg-2 text-center links-section">
+  <h3 class="margin">Enlaces Relevantes</h3>
+  <ul>
+    <li><a href="https://www.who.int/es/health-topics/hand-hygiene" target="_blank">OMS: Higiene de Manos</a></li>
+    <li><a href="https://www.gob.mx/salud/articulos/higiene-personal" target="_blank">Gobierno de México: Higiene Personal</a></li>
+    <li><a href="https://www.ada.org/es" target="_blank">Asociación Dental Americana: Cuidado Bucal</a></li>
+    <li><a href="https://www.mayoclinic.org/es/healthy-lifestyle/adult-health/in-depth/skin-care/art-20048237" target="_blank">Mayo Clinic: Cuidado de la Piel</a></li>
+  </ul>
+</section>
+
+<!-- Conclusión -->
+<section id="conclusion" class="container-fluid bg-3 text-center">
+  <h3 class="margin">Conclusión</h3>
+  <p>En resumen, la higiene personal y el cuidado bucal son pilares de una vida saludable y plena. Adoptar estas prácticas no solo previene enfermedades, sino que eleva tu confianza y bienestar general. Recuerda: pequeños cambios generan grandes impactos. ¡Cuídate hoy y todos los días!</p>
+  <img src="https://via.placeholder.com/400x250/4CAF50/ffffff?text=Bienestar+Total" class="img-responsive margin" alt="Gráfico de conclusión" width="400" height="250">
+</section>
+
+<!-- Footer -->
+<footer>
+  <h2>Higiene Personal y Cuidado Bucal</h2>
+  <h4>Guía Educativa por Grok, xAI</h4>
+  <p>&copy; 2025. Todos los derechos reservados. Consulta a profesionales de la salud para consejos personalizados.</p>
+</footer>
+
+</body>
+</html>
